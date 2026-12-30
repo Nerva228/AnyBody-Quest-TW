@@ -7,7 +7,7 @@ export const BODY_ATLAS_ZONES = [
     cy: 42,
     icon: '🧠',
     ammrPaths: [
-      'AMMR/Body/AAUHuman/Trunk/SegmentsCervical',
+      'AMMR/Body/AAUHuman/Trunk/SegmentsCervicalSpine.any',
       'AMMR/Application/Examples/MaxForceNeckModel',
       'AMMR/Application/Examples/SeatedHumanFullWithNeck'
     ],

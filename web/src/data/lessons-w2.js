@@ -144,7 +144,7 @@ export const LESSONS_W2 = [
       }
     ],
     localFiles: [
-      'anyscript-demos/ClassExamples/AnyBodyStudy.any',
+      'anyscript-demos/ClassExamples/AnyBodyStudy.MechObjectExclude.any',
       'AMMR/Application/Examples/StandingModel/StandingModel.Main.any'
     ],
     officialLinks: [
@@ -296,7 +296,8 @@ export const LESSONS_W2 = [
     ],
     localFiles: [
       'anyscript-demos/ClassExamples/AnyMuscleModel3E.any',
-      'AMMR/Body/AAUHuman/BodyModels/GenericBodyModel/Calibration.any'
+      'anyscript-demos/Demo.Arm2D.Mus3E.any',
+      'AMMR/Body/AAUHuman/BodyModels/GenericBodyModel/CalibrationSequence.any'
     ],
     officialLinks: [
       { label: 'Muscle Modeling 教材', url: 'https://anyscript.org/tutorials/Muscle_modeling/index.html' },
@@ -448,8 +449,9 @@ export const LESSONS_W2 = [
       }
     ],
     localFiles: [
-      'anyscript-demos/ClassExamples/AnyMuscleRecruitment.any',
-      'AMMR/Application/Examples/StandingLift/StandingLift.Main.any'
+      'anyscript-demos/ClassExamples/AnyForceConOnMuscleActivity.any',
+      'anyscript-demos/ClassExamples/AnyRecruitedActuator.any',
+      'AMMR/Application/Examples/StandingLift/StandingLift.main.any'
     ],
     officialLinks: [
       { label: 'Muscle Recruitment 教材', url: 'https://anyscript.org/tutorials/MuscleRecruitment/index.html' },
@@ -601,8 +603,9 @@ export const LESSONS_W2 = [
     ],
     localFiles: [
       'anyscript-demos/ClassExamples/AnyMetabModel.any',
-      'AMMR/Application/Examples/CrossTrainer/CrossTrainer.Main.any',
-      'AMMR/Application/Examples/BikeModel/BikeModel.Main.any'
+      'anyscript-demos/ClassExamples/AnyMuscleModel3E_Metabolics',
+      'AMMR/Application/Examples/CrossTrainer/CrossTrainer.main.any',
+      'AMMR/Application/Examples/BikeModel/BikeModel-FullBody.main.any'
     ],
     officialLinks: [
       { label: 'Forum 搜尋 Pmet2', url: `${OFFICIAL_LINKS.forum}search?q=Pmet2+MetabolicMuscles2` },

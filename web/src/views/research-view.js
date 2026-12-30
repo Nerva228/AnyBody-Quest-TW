@@ -3,9 +3,10 @@ import {
   OUTPUT_CHEATSHEET,
   DEBUG_CLINIC,
   VV_CHECKLIST,
-  OFFICIAL_WEBCASTS
+  OFFICIAL_WEBCASTS,
+  PRIVATE_FOLDERS
 } from '../data/research-data.js';
-import { OFFICIAL_LINKS } from '../data/index.js';
+import { OFFICIAL_LINKS, PRIVATE_MATERIALS_REPO_URL } from '../data/index.js';
 import { getState, toggleChecklistItem } from '../state/store.js';
 import { escapeHtml, copyToClipboard } from '../utils/dom.js';
 
@@ -234,6 +235,38 @@ export function renderResearchView(container, initialTab = 'papers', onChromeUpd
       });
     } else if (activeTab === 'official') {
       body.innerHTML = `
+        <div class="card card--accent" style="margin-bottom:12px;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+            <h2 style="margin:0;font-size:1.02rem;font-weight:800;">📂 我的 AnyBody 8.0 三大資料夾（Private Repo 直連）</h2>
+            <span class="tag-pill tag-pill--coral">🔒 僅本人登入 GitHub 可開啟</span>
+          </div>
+          <p class="muted-note" style="margin-bottom:10px;">
+            已同步至 Private Repo：<a href="${escapeHtml(PRIVATE_MATERIALS_REPO_URL)}" target="_blank" rel="noopener noreferrer"><code>Nerva228/My-AnyBody-Tutorial</code> ↗</a>（點選卡片或子路徑可直接瀏覽）
+          </p>
+          <div class="grid-3" style="gap:10px;">
+            ${PRIVATE_FOLDERS.map(
+              (f) => `
+              <div class="card card--compact" style="margin-top:0;display:flex;flex-direction:column;gap:8px;">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+                  <span class="tag-pill tag-pill--accent">${f.icon} ${escapeHtml(f.badge)}</span>
+                  <span class="muted-note" style="font-size:0.7rem;">🔒 Private</span>
+                </div>
+                <div style="font-size:0.98rem;font-weight:800;font-family:var(--font-mono);">${escapeHtml(f.name)}</div>
+                <div class="muted-note" style="margin:0;flex:1;">${escapeHtml(f.desc)}</div>
+                <div class="tags-row">
+                  ${f.subLinks
+                    .map(
+                      (sl) => `<a class="btn btn--sm" style="font-family:var(--font-mono);font-size:0.69rem;padding:4px 7px;" href="${escapeHtml(sl.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(sl.label)} ↗</a>`
+                    )
+                    .join('')}
+                </div>
+                <a class="btn btn--primary btn--sm btn--block" href="${escapeHtml(f.url)}" target="_blank" rel="noopener noreferrer">開啟資料夾 ↗</a>
+              </div>`
+            ).join('')}
+          </div>
+        </div>
+
+        <h2 style="margin:0 0 8px;font-size:0.96rem;font-weight:800;">🌐 官方網站、影片與教學資源</h2>
         <div class="grid-2">
           ${OFFICIAL_WEBCASTS.map(
             (w) => `

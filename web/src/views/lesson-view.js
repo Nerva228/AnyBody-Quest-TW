@@ -1,4 +1,4 @@
-import { getLessonById, getAdjacentLessons, LOCAL_ANYBODY_ROOT } from '../data/index.js';
+import { getLessonById, getAdjacentLessons, LOCAL_ANYBODY_ROOT, PRIVATE_MATERIALS_REPO_URL } from '../data/index.js';
 import {
   getState,
   markLessonVisited,
@@ -210,17 +210,27 @@ export function renderLessonView(container, lessonId, initialStage = 'overview',
         }
       });
     } else if (activeStage === 'resources') {
+      const buildPrivateGithubUrl = (relPath) => {
+        const clean = String(relPath || '').replace(/\/+$/, '');
+        const isFile = /\.[a-z0-9]+$/i.test(clean.split('/').pop() || '');
+        const encoded = encodeURI(clean).replaceAll('[', '%5B').replaceAll(']', '%5D');
+        return `${PRIVATE_MATERIALS_REPO_URL}/${isFile ? 'blob' : 'tree'}/main/${encoded}`;
+      };
+
       bodyEl.innerHTML = `
         <div class="card">
-          <h2 style="margin:0 0 6px;font-size:1.02rem;font-weight:800;">💻 本機 AnyBody.8.0 對應檔案路徑</h2>
-          <p class="muted-note" style="margin-bottom:8px;">根目錄：<code>${escapeHtml(LOCAL_ANYBODY_ROOT)}</code></p>
+          <h2 style="margin:0 0 6px;font-size:1.02rem;font-weight:800;">💻 本機 &amp; Private Repo 對應檔案</h2>
+          <p class="muted-note" style="margin-bottom:8px;">本機根目錄：<code>${escapeHtml(LOCAL_ANYBODY_ROOT)}</code> ｜ 🔒 點 <strong>GitHub ↗</strong> 需登入帳號瀏覽 Private Repo</p>
           ${lesson.localFiles
             .map((p) => {
               const fullWin = `${LOCAL_ANYBODY_ROOT}\\${p.replaceAll('/', '\\')}`;
               return `
-                <div class="path-row">
+                <div class="path-row" style="flex-wrap:wrap;">
                   <span class="path-row__code">${escapeHtml(p)}</span>
-                  <button type="button" class="btn btn--sm" data-copy-path="${escapeHtml(fullWin)}">複製完整路徑</button>
+                  <div style="display:flex;gap:5px;flex-shrink:0;">
+                    <a class="btn btn--soft btn--sm" href="${escapeHtml(buildPrivateGithubUrl(p))}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <button type="button" class="btn btn--sm" data-copy-path="${escapeHtml(fullWin)}">複製路徑</button>
+                  </div>
                 </div>`;
             })
             .join('')}

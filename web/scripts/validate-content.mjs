@@ -5,7 +5,8 @@ import {
   OUTPUT_CHEATSHEET,
   DEBUG_CLINIC,
   VV_CHECKLIST,
-  OFFICIAL_WEBCASTS
+  OFFICIAL_WEBCASTS,
+  PRIVATE_FOLDERS
 } from '../src/data/research-data.js';
 
 const errors = [];
@@ -76,6 +77,7 @@ assert(OUTPUT_CHEATSHEET.length >= 4, `Expected >= 4 output cheatsheet groups`);
 assert(DEBUG_CLINIC.length >= 10, `Expected >= 10 debug clinic items, got ${DEBUG_CLINIC.length}`);
 assert(VV_CHECKLIST.length >= 18, `Expected >= 18 V&V checklist items, got ${VV_CHECKLIST.length}`);
 assert(OFFICIAL_WEBCASTS.length >= 5, `Expected >= 5 official webcast/resource items`);
+assert(PRIVATE_FOLDERS.length === 3, `Expected 3 private folders, got ${PRIVATE_FOLDERS.length}`);
 
 if (errors.length > 0) {
   console.error(`❌ Content validation failed with ${errors.length} error(s):`);

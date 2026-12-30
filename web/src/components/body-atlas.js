@@ -1,7 +1,14 @@
 import { BODY_ATLAS_ZONES } from '../data/body-atlas-data.js';
-import { getLessonById } from '../data/index.js';
+import { getLessonById, PRIVATE_MATERIALS_REPO_URL } from '../data/index.js';
 import { escapeHtml, copyToClipboard } from '../utils/dom.js';
 import { isLessonUnlocked } from '../state/store.js';
+
+function buildPrivateGithubUrl(relPath) {
+  const clean = String(relPath || '').replace(/\/+$/, '');
+  const isFile = /\.[a-z0-9]+$/i.test(clean.split('/').pop() || '');
+  const encoded = encodeURI(clean).replaceAll('[', '%5B').replaceAll(']', '%5D');
+  return `${PRIVATE_MATERIALS_REPO_URL}/${isFile ? 'blob' : 'tree'}/main/${encoded}`;
+}
 
 export function renderBodyAtlas(container, navigateTo) {
   let activeId = 'rowing-wholebody';
@@ -62,13 +69,16 @@ export function renderBodyAtlas(container, navigateTo) {
             ${zone.metrics.map((m) => `<span class="tag-pill tag-pill--accent">${escapeHtml(m)}</span>`).join('')}
           </div>
 
-          <div style="font-size:0.78rem;font-weight:800;color:var(--fg-muted);margin-bottom:4px;">對應 AMMR / 本機路徑（點按複製）</div>
+          <div style="font-size:0.78rem;font-weight:800;color:var(--fg-muted);margin-bottom:4px;">對應 AMMR / Private Repo 路徑（🔒 需登入 GitHub）</div>
           ${zone.ammrPaths
             .map(
               (p) => `
-            <div class="path-row">
+            <div class="path-row" style="flex-wrap:wrap;">
               <span class="path-row__code">${escapeHtml(p)}</span>
-              <button type="button" class="btn btn--sm" data-copy="${escapeHtml(p)}">複製</button>
+              <div style="display:flex;gap:5px;flex-shrink:0;">
+                <a class="btn btn--soft btn--sm" href="${escapeHtml(buildPrivateGithubUrl(p))}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <button type="button" class="btn btn--sm" data-copy="${escapeHtml(p)}">複製</button>
+              </div>
             </div>`
             )
             .join('')}
