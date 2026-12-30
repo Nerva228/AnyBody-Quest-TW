@@ -296,7 +296,8 @@ export const LESSONS_W5 = [
       }
     ],
     localFiles: [
-      'Python/',
+      'anyscript-demos/ClassExamples/AnyFunEx.any',
+      'Documentation/',
       'AMMR/Application/MocapExamples/ADL_Gait_[beta]'
     ],
     officialLinks: [
@@ -443,7 +444,7 @@ export const LESSONS_W5 = [
     ],
     localFiles: [
       'Documentation/',
-      'Python/'
+      'AMMR/Application/Examples/KneeForcesExample'
     ],
     officialLinks: [
       { label: 'Validation 教材', url: 'https://anyscript.org/tutorials/Validation_of_models/index.html' },
@@ -595,7 +596,7 @@ export const LESSONS_W5 = [
     localFiles: [
       'Documentation/',
       'AMMR/Application/Examples/',
-      'Python/'
+      'anyscript-demos/ClassExamples/'
     ],
     officialLinks: [
       { label: '官方 Publications（找目標期刊範本）', url: OFFICIAL_LINKS.publications },

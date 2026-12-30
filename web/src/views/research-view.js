@@ -249,8 +249,8 @@ export function renderResearchView(container, initialTab = 'papers', onChromeUpd
         </div>
 
         <div class="card" style="margin-top:12px;">
-          <h2 style="margin:0 0 6px;font-size:0.96rem;font-weight:800;">💻 本機 4 資料夾同步腳本（限 Private Repo）</h2>
-          <p class="page-subtitle" style="margin-bottom:8px;">回電腦後請在 <strong>Private Repo（<code>My-AnyBody-Tutorial</code>）</strong> 根目錄開啟 PowerShell 執行此指令，過濾 &gt;50 MB 與 Python 二進位後備份（本公開 App Repo <code>AnyBody-Quest-TW</code> 僅放 100% 原創教材）：</p>
+          <h2 style="margin:0 0 6px;font-size:0.96rem;font-weight:800;">💻 本機 3 資料夾同步腳本（限 Private Repo）</h2>
+          <p class="page-subtitle" style="margin-bottom:8px;">回電腦後請在 <strong>Private Repo（<code>My-AnyBody-Tutorial</code>）</strong> 根目錄開啟 PowerShell 執行此指令，過濾 &gt;50 MB 大檔後備份 <code>AMMR</code>、<code>anyscript-demos</code>、<code>Documentation</code>（<code>Python</code> 為內嵌執行環境不需備份；公開 Repo <code>AnyBody-Quest-TW</code> 僅放 100% 原創教材）：</p>
           <div class="code-box">.\\scripts\\sync-local-anybody.cmd -DryRun
 .\\scripts\\sync-local-anybody.cmd -AutoPush
 # 或：powershell -NoProfile -ExecutionPolicy Bypass -File .\\scripts\\sync-local-anybody.ps1 -DryRun</div>

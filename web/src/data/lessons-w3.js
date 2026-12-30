@@ -594,7 +594,7 @@ export const LESSONS_W3 = [
     ],
     localFiles: [
       'anyscript-demos/ClassExamples/AnyFunEx.any',
-      'Python/',
+      'Documentation/',
       'AMMR/Body/AAUHuman/BuildTools'
     ],
     officialLinks: [

@@ -608,7 +608,7 @@ export const LESSONS_W4 = [
     localFiles: [
       'anyscript-demos/ClassExamples/AnyMetabModel.any',
       'AMMR/Application/Examples/CrossTrainer/CrossTrainer.Main.any',
-      'Python/'
+      'Documentation/'
     ],
     officialLinks: [
       { label: 'PMC9549202 分區代謝範本', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9549202/' },
