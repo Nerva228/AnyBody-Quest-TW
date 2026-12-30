@@ -6,7 +6,7 @@
 - 🧩 **架構**：零框架、零第三方 npm 套件，純 ES Module + SVG 即時物理運算
 - 🔒 **版權隔離（方案 A 雙 Repo 分離）**：
   - 本 **Public Repo（`AnyBody-Quest-TW`）** 僅存放 **100% 原創繁中互動教學內容、客製 SVG、沙盒運算與外部連結**，絕不包含任何商業軟體檔案。
-  - 隨商業授權附帶的本機 `AnyBody.8.0` 參考資料夾（`AMMR`、`anyscript-demos`、`Documentation`、`Python`），僅存放於個人 **Private Repo（[`Nerva228/My-AnyBody-Tutorial`](https://github.com/Nerva228/My-AnyBody-Tutorial)）**。
+  - 隨商業授權附帶的本機 `AnyBody.8.0` 參考資料夾（`AMMR`、`anyscript-demos`、`Documentation`），僅存放於個人 **Private Repo（[`Nerva228/My-AnyBody-Tutorial`](https://github.com/Nerva228/My-AnyBody-Tutorial)）**（內嵌的 `Python` 執行環境不需備份）。
 
 ---
 

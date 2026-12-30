@@ -224,7 +224,7 @@ export function renderLessonView(container, lessonId, initialStage = 'overview',
                 </div>`;
             })
             .join('')}
-          <p class="muted-note" style="margin-top:8px;">※ 回電腦後請在 Private Repo（<code>My-AnyBody-Tutorial</code>）根目錄執行 <code>.\\scripts\\sync-local-anybody.cmd -DryRun</code> 過濾同步本機 4 個資料夾（絕不放進公開 App Repo）。</p>
+          <p class="muted-note" style="margin-top:8px;">※ 回電腦後請在 Private Repo（<code>My-AnyBody-Tutorial</code>）根目錄執行 <code>.\\scripts\\sync-local-anybody.cmd -DryRun</code> 過濾同步本機 3 個資料夾（AMMR、anyscript-demos、Documentation；絕不放進公開 App Repo）。</p>
         </div>
 
         <div class="card">
