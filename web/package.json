@@ -1,0 +1,14 @@
+{
+  "name": "anybody-quest-tw",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AnyBody 8.0 / AMMR 3.0 生物力學互動闖關學習網 — 台灣繁體中文 Q1/Q2 研究行動學習版",
+  "scripts": {
+    "validate": "node scripts/validate-content.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build": "node scripts/validate-content.mjs && node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs --dir .",
+    "preview": "node scripts/serve.mjs --dir dist"
+  }
+}

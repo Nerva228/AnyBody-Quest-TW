@@ -1,0 +1,28 @@
+# Build outputs & dependencies
+web/dist/
+web/node_modules/
+node_modules/
+
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+
+# Environment & Secrets (never commit tokens!)
+.env
+.env.local
+.env.*.local
+*.pat
+*.token
+
+# Defensive block: NEVER commit proprietary AnyBody 8.0 folders to this PUBLIC repo!
+# Keep those strictly inside the private repo: Nerva228/My-AnyBody-Tutorial
+AMMR/
+anyscript-demos/
+Documentation/
+Python/
+*.h5
+*.anydata.h5

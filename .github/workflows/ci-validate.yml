@@ -1,0 +1,30 @@
+name: CI Validate AnyBody Quest PWA
+
+on:
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Validate content schema
+        run: npm --prefix web run validate
+
+      - name: Run unit tests
+        run: npm --prefix web test
+
+      - name: Build production PWA bundle
+        run: npm --prefix web run build

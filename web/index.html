@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>AnyBody 8.0 生物力學互動闖關學習網｜AMMR 3.0 &amp; Q1/Q2 研究實戰</title>
+    <meta
+      name="description"
+      content="專為手機學習與 Q1/Q2 論文研究打造的 AnyBody 8.0 / AMMR 3.0 台灣繁中互動 PWA。涵蓋骨頭/ISB 座標、旋轉順序、關節驅動、划船機 Ergometer、脊椎外骨骼、肩臂復健、Python AnyPyTools 與即時生物力學沙盒。"
+    />
+    <meta name="app-build-version" content="__BUILD_VERSION__" />
+    <meta name="theme-color" content="#0d7c86" id="meta-theme-color" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="AnyBody 學" />
+
+    <link rel="icon" type="image/png" href="./icons/favicon-64.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles/tokens.css" />
+    <link rel="stylesheet" href="./src/styles/layout.css" />
+    <link rel="stylesheet" href="./src/styles/components.css" />
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('anybody_quest_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
+          document.documentElement.setAttribute('data-theme', theme);
+          var meta = document.getElementById('meta-theme-color');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#0c131d' : '#0d7c86');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="app-shell" class="app-shell">
+      <header id="top-bar" class="top-bar" role="banner"></header>
+      <div id="update-banner" class="update-banner" hidden role="status" aria-live="polite"></div>
+      <main id="main-stage" class="main-stage" role="main" tabindex="-1"></main>
+      <nav id="bottom-nav" class="bottom-nav" aria-label="主要學習導覽"></nav>
+    </div>
+
+    <div id="lightbox-modal" class="lightbox-modal" hidden aria-modal="true" role="dialog" aria-label="圖表放大檢視">
+      <button id="lightbox-close-btn" class="lightbox-close" type="button" aria-label="關閉檢視">✕</button>
+      <div id="lightbox-body" class="lightbox-body"></div>
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+
+    <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
