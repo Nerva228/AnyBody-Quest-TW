@@ -146,6 +146,9 @@ export const LESSONS_W5 = [
     localFiles: [
       'AMMR/Application/Examples/KneeSimulator',
       'AMMR/Application/Examples/SpineFixationWithForceDepKinematics',
+      'AMMR/Application/Examples/StandingLift/StandingLiftFEA.main.any',
+      'anyscript-demos/ClassExamples/AnyOprSetForceDepKin.any',
+      'anyscript-demos/ClassExamples/AnyMechOutputFileForceExport.any',
       'Documentation/'
     ],
     officialLinks: [
@@ -296,7 +299,7 @@ export const LESSONS_W5 = [
       }
     ],
     localFiles: [
-      'anyscript-demos/ClassExamples/AnyFunEx.any',
+      'anyscript-demos/ClassExamples/AnyFunEx/AnyFunEx.py',
       'Documentation/',
       'AMMR/Application/MocapExamples/ADL_Gait_[beta]'
     ],

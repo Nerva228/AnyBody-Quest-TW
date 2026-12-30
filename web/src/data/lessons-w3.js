@@ -143,8 +143,8 @@ export const LESSONS_W3 = [
       }
     ],
     localFiles: [
-      'AMMR/Application/MocapExamples/Plug-in-gait_Simple/Plug-in-gait_Simple.Main.any',
-      'AMMR/Application/MocapExamples/BVH_BoxLift/BVH_BoxLift.Main.any',
+      'AMMR/Application/MocapExamples/Plug-in-gait_Simple/FullBody.main.any',
+      'AMMR/Application/MocapExamples/BVH_BoxLift',
       'AMMR/Application/MocapExamples/BVH_Xsens_OptimizeOrigin'
     ],
     officialLinks: [
@@ -295,7 +295,8 @@ export const LESSONS_W3 = [
       }
     ],
     localFiles: [
-      'AMMR/Application/MocapExamples/BVH_BoxLift/BVH_BoxLift.Main.any',
+      'AMMR/Application/MocapExamples/Plug-in-gait_Simple/FullBody_GRFPrediction.main.any',
+      'AMMR/Application/MocapExamples/BVH_BoxLift',
       'AMMR/Application/Examples/StandingPosturePredictionWithLoad'
     ],
     officialLinks: [
@@ -593,9 +594,10 @@ export const LESSONS_W3 = [
       }
     ],
     localFiles: [
-      'anyscript-demos/ClassExamples/AnyFunEx.any',
+      'anyscript-demos/ClassExamples/AnyFunEx/AnyFunEx.any',
+      'anyscript-demos/ClassExamples/AnyFunEx/AnyFunEx.py',
       'Documentation/',
-      'AMMR/Body/AAUHuman/BuildTools'
+      'AMMR/Body/AAUHuman/BodyModels/GenericBodyModel/Helper.ClassTemplates.any'
     ],
     officialLinks: [
       { label: 'Advanced Script Features 教材', url: 'https://anyscript.org/tutorials/Advanced_script_features/index.html' },

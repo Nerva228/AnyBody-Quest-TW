@@ -1,4 +1,4 @@
-import { OFFICIAL_LINKS } from './curriculum-meta.js';
+import { OFFICIAL_LINKS, PRIVATE_MATERIALS_REPO_URL } from './curriculum-meta.js';
 
 export const PUBLICATIONS = [
   {
@@ -477,3 +477,49 @@ export const OFFICIAL_WEBCASTS = [
     url: OFFICIAL_LINKS.ammrDocs
   }
 ];
+
+export const PRIVATE_FOLDERS = [
+  {
+    id: 'ammr',
+    icon: '🦴',
+    name: 'AMMR',
+    badge: 'AMMR 3.0.1',
+    desc: '官方人體模型庫（Body/AAUHuman）與所有應用、動捕範例（Application）。',
+    path: 'AMMR',
+    url: `${PRIVATE_MATERIALS_REPO_URL}/tree/main/AMMR`,
+    subLinks: [
+      { label: 'Application/Examples', path: 'AMMR/Application/Examples', url: `${PRIVATE_MATERIALS_REPO_URL}/tree/main/AMMR/Application/Examples` },
+      { label: 'Application/MocapExamples', path: 'AMMR/Application/MocapExamples', url: `${PRIVATE_MATERIALS_REPO_URL}/tree/main/AMMR/Application/MocapExamples` },
+      { label: 'Body/AAUHuman', path: 'AMMR/Body/AAUHuman', url: `${PRIVATE_MATERIALS_REPO_URL}/tree/main/AMMR/Body/AAUHuman` }
+    ]
+  },
+  {
+    id: 'anyscript-demos',
+    icon: '🧪',
+    name: 'anyscript-demos',
+    badge: '官方範例集',
+    desc: '輕量 AnyScript 語法示範、驅動波形、代謝功耗與 AnyFunEx 橋接程式。',
+    path: 'anyscript-demos',
+    url: `${PRIVATE_MATERIALS_REPO_URL}/tree/main/anyscript-demos`,
+    subLinks: [
+      { label: 'ClassExamples', path: 'anyscript-demos/ClassExamples', url: `${PRIVATE_MATERIALS_REPO_URL}/tree/main/anyscript-demos/ClassExamples` },
+      { label: 'ClassExamples/AnyFunEx', path: 'anyscript-demos/ClassExamples/AnyFunEx', url: `${PRIVATE_MATERIALS_REPO_URL}/tree/main/anyscript-demos/ClassExamples/AnyFunEx` },
+      { label: 'ClassExamples/AnyMuscleModel3E_Metabolics', path: 'anyscript-demos/ClassExamples/AnyMuscleModel3E_Metabolics', url: `${PRIVATE_MATERIALS_REPO_URL}/tree/main/anyscript-demos/ClassExamples/AnyMuscleModel3E_Metabolics` }
+    ]
+  },
+  {
+    id: 'documentation',
+    icon: '📖',
+    name: 'Documentation',
+    badge: '離線手冊',
+    desc: 'AnyBody 8.0 離線 HTML 教材、AnyScript 參考手冊與版本更新說明。',
+    path: 'Documentation',
+    url: `${PRIVATE_MATERIALS_REPO_URL}/tree/main/Documentation`,
+    subLinks: [
+      { label: 'Tutorials', path: 'Documentation/Tutorials', url: `${PRIVATE_MATERIALS_REPO_URL}/tree/main/Documentation/Tutorials` },
+      { label: 'AnyScriptReference', path: 'Documentation/AnyScriptReference', url: `${PRIVATE_MATERIALS_REPO_URL}/tree/main/Documentation/AnyScriptReference` },
+      { label: 'ReleaseNotes.html', path: 'Documentation/ReleaseNotes.html', url: `${PRIVATE_MATERIALS_REPO_URL}/blob/main/Documentation/ReleaseNotes.html` }
+    ]
+  }
+];
+

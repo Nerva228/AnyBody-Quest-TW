@@ -146,7 +146,7 @@ export const LESSONS_W4 = [
     ],
     localFiles: [
       'AMMR/Application/Examples/ExoskeletonTrunk',
-      'AMMR/Application/Examples/StandingLift/StandingLift.Main.any',
+      'AMMR/Application/Examples/StandingLift/StandingLift.main.any',
       'AMMR/Body/AAUHuman/Trunk'
     ],
     officialLinks: [
@@ -452,9 +452,9 @@ export const LESSONS_W4 = [
       }
     ],
     localFiles: [
-      'AMMR/Application/Examples/SeatedHuman/SeatedHuman.Main.any',
-      'AMMR/Application/Examples/CrossTrainer/CrossTrainer.Main.any',
-      'anyscript-demos/ClassExamples/AnyPrismaticJoint.any'
+      'AMMR/Application/Examples/SeatedHuman/SeatedHuman.main.any',
+      'AMMR/Application/Examples/CrossTrainer/CrossTrainer.main.any',
+      'anyscript-demos/Demo.SliderCrank2D.any'
     ],
     officialLinks: [
       { label: '官方 Publications（rowing/ergometer）', url: OFFICIAL_LINKS.publications },
@@ -607,7 +607,8 @@ export const LESSONS_W4 = [
     ],
     localFiles: [
       'anyscript-demos/ClassExamples/AnyMetabModel.any',
-      'AMMR/Application/Examples/CrossTrainer/CrossTrainer.Main.any',
+      'anyscript-demos/ClassExamples/AnyMuscleModel3E_Metabolics',
+      'AMMR/Application/Examples/CrossTrainer/CrossTrainer.main.any',
       'Documentation/'
     ],
     officialLinks: [

@@ -145,7 +145,7 @@ export const LESSONS_W1 = [
     ],
     localFiles: [
       'AMMR/Application/Examples/StandingModel/StandingModel.Main.any',
-      'AMMR/Application/Examples/SeatedHuman/SeatedHuman.Main.any',
+      'AMMR/Application/Examples/SeatedHuman/SeatedHuman.main.any',
       'AMMR/Body/AAUHuman/bm-parameters.toml',
       'Documentation/'
     ],
@@ -301,7 +301,7 @@ export const LESSONS_W1 = [
       'AMMR/Body/AAUHuman/Arm/Seg.any',
       'AMMR/Body/AAUHuman/LegTLEM2.1/Seg.any',
       'anyscript-demos/ClassExamples/AnySeg.any',
-      'anyscript-demos/ClassExamples/AnySurfCylinder.any'
+      'anyscript-demos/ClassExamples/AnySurfCylinderFit'
     ],
     officialLinks: [
       { label: 'AnyScript Tutorials', url: OFFICIAL_LINKS.tutorials },
@@ -607,10 +607,10 @@ export const LESSONS_W1 = [
       }
     ],
     localFiles: [
-      'anyscript-demos/ClassExamples/AnyRevoluteJoint.any',
-      'anyscript-demos/ClassExamples/AnyPrismaticJoint.any',
-      'anyscript-demos/ClassExamples/AnyKinEqInterPolDriver.any',
-      'anyscript-demos/ClassExamples/AnyKinEqFourierDriver.any'
+      'anyscript-demos/Demo.Drivers.any',
+      'anyscript-demos/Demo.SliderCrank2D.any',
+      'anyscript-demos/Demo.SliderCrank3D.any',
+      'anyscript-demos/ClassExamples/AnyKinMeasureOrgAndAnyKinEq.any'
     ],
     officialLinks: [
       { label: 'Mechanical Elements 教材', url: 'https://anyscript.org/tutorials/The_mechanical_elements/index.html' },
@@ -759,9 +759,11 @@ export const LESSONS_W1 = [
       }
     ],
     localFiles: [
-      'anyscript-demos/ClassExamples/AnyForce3D.any',
-      'anyscript-demos/ClassExamples/AnyGeneralMuscle.any',
-      'AMMR/Application/Examples/StandingLift/StandingLift.Main.any'
+      'anyscript-demos/ClassExamples/AnyForce.any',
+      'anyscript-demos/ClassExamples/AnyReacForce.any',
+      'anyscript-demos/ClassExamples/AnyMuscleGeneric.any',
+      'anyscript-demos/ClassExamples/AnyForceSurfaceContact',
+      'AMMR/Application/Examples/StandingLift/StandingLift.main.any'
     ],
     officialLinks: [
       { label: 'Forum 搜尋 AnyGeneralMuscle', url: `${OFFICIAL_LINKS.forum}search?q=AnyGeneralMuscle+contact` },
